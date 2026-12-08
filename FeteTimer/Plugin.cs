@@ -35,7 +35,7 @@ namespace FeteTimer
         public static DevTelemetry? Telemetry { get; private set; }
         public static ITeleportBackend Teleport { get; private set; } = null!;
 
-        /// <summary>Shared across every XIV Hub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
+        /// <summary>Shared across every XivHub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
         public static HubThemeConfigService ThemeConfig { get; private set; } = null!;
 
         public WindowSystem WindowSystem = new("FeteTimer");
